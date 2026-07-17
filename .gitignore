@@ -1,0 +1,8 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+
+# Render outputs (image.png is kept for the README)
+*.ppm
+render_log.txt
